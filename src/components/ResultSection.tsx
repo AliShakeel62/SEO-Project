@@ -1,7 +1,7 @@
 // src/components/ResultsSection.jsx
-import React, { useEffect } from 'react';
+import React from 'react';
 import styled from 'styled-components';
-import { motion, AnimatePresence } from 'framer-motion';
+import { AnimatePresence } from 'framer-motion';
 import KeywordCard from './KeywordCard';
 
 const ResultsContainer = styled.div`

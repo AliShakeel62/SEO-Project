@@ -1,5 +1,7 @@
 // src/utils/mockData.js
-const mockData = {
+// src/utils/mockData.js
+import type { KeywordData } from "../types";
+const mockData :Record<string, KeywordData[]> = {
   "sustainable fashion": [
     {
       keyword: "sustainable fashion brands",

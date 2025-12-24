@@ -1,6 +1,6 @@
 // src/App.jsx
-import React, { useState } from 'react';
-import styled, { createGlobalStyle } from 'styled-components';
+import { useState } from 'react';
+import styled from 'styled-components';
 import { GlobalStyles } from './styles/GlobalStyles';
 import Header from './components/Header';
 import InputPanel from './components/InputPanel';
@@ -21,7 +21,7 @@ const MainContent = styled.main`
 `;
 
 const App = () => {
-  const { data, loading, error, execute } = useApi(apiService.analyzeKeywords);
+  const {  loading,  execute } = useApi(apiService.analyzeKeywords);
   const [results, setResults] = useState(null);
 
   const handleAnalyze = async (formData: { topic: string; country: string }) => {
